@@ -1,0 +1,13 @@
+{
+  "name": "codemie-taskflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CodeMie TaskFlow - vanilla JS todo list",
+  "type": "commonjs",
+  "scripts": {
+    "test:harness": "node tests/manual_test_harness.js"
+  },
+  "devDependencies": {
+    "jsdom": "^26.0.0"
+  }
+}

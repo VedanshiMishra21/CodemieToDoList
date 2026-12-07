@@ -1,0 +1,18 @@
+```mermaid
+flowchart TB
+  U[User] -->|interacts| UI[UI (DOM)
+index.html + style.css]
+  UI -->|events| JS[TaskFlow Logic
+script.js]
+  JS -->|read| LS[(localStorage)
+key: taskflow.tasks]
+  JS -->|write| LS
+
+  JS -->|derives| Summary[Summary counts
+Total/Active/Completed]
+  JS -->|derives| Visible[Visible tasks
+filter AND search]
+
+  Summary --> UI
+  Visible --> UI
+```

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temp / build artifacts
+.tmp/
+tmp/
+dist/
+
+# Coverage
+coverage/
+
+# Secrets (defense-in-depth)
+.env
+.env.*
+
+# Tooling folders (keep if needed; currently excluded from repo by default)
+.codemie/
+.claude/

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>TaskFlow</h1>
+
+    <form id="task-form" class="add-form" autocomplete="off">
+      <label for="task-input" class="add-label">New task</label>
+      <div class="add-row">
+        <input type="text" id="task-input" placeholder="What needs to be done?">
+        <button type="submit" id="add-btn">Add</button>
+      </div>
+      <p id="task-error" class="error" role="alert"></p>
+    </form>
+
+    <div class="search">
+      <label for="search-input" class="search-label">Search tasks</label>
+      <input type="text" id="search-input" placeholder="Search tasks" autocomplete="off">
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter tasks">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-filter="active" aria-pressed="false">Active</button>
+      <button type="button" class="filter-btn" data-filter="completed" aria-pressed="false">Completed</button>
+    </div>
+
+    <div class="summary">
+      <p class="summary-counts">
+        <span>Total: <strong id="count-total">0</strong></span>
+        <span>Active: <strong id="count-active">0</strong></span>
+        <span>Completed: <strong id="count-completed">0</strong></span>
+      </p>
+      <button type="button" id="clear-completed">Clear completed</button>
+    </div>
+
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty-state" class="empty-state" hidden></p>
+  </main>
+</body>
+</html>
